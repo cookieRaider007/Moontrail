@@ -1,0 +1,8 @@
+1
+2,2,3,18,80
+Dew Hollow,Moss Bat
+Sunken Pier,Tide Fang
+Ember Hill,Coal Imp
+Frost Vale,Ice Wing
+Star Keep,Dusk King
+Moon Gate,Eclipse
